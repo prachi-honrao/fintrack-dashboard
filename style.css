@@ -1,0 +1,101 @@
+body{
+    background-color: #f0f4f9;
+}
+
+#sidebar{
+    width: 15%;
+     height: 100vh;
+     background-color: white;
+     position: fixed;
+     top: 0;
+     display: flex;
+     flex-direction: column;
+}
+
+#title p{
+color: #042C53;
+font-size: 2rem;
+font-family: 'Inter';
+margin-left: 30px;
+margin-top: 15px;
+font-weight: 550;
+}
+
+.items{
+    color: #185FA5;
+    font-size: 1.2rem;
+}
+.menu-item {
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.menu-item.active {
+    background-color: #E7EEF7;
+}
+
+.menu-item i {
+    margin-right: 10px;
+}
+#main-sec {
+    margin-left: 15%;
+    padding: 20px;
+    position: relative; 
+}
+
+.role-wrapper {
+    position: absolute;
+    top: 20px;
+    right: 50px;  
+    display: flex;
+    align-items: center;
+    background-color: #E7EEF7;
+    padding: 6px 12px;
+    border-radius: 10px;
+    gap: 6px;
+}
+
+
+.role-wrapper i {
+    color: #1E3A8A;
+    font-size: 14px;
+    
+}
+
+
+.role-dropdown {
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1E3A8A;
+    cursor: pointer;
+    outline: none;
+   
+}
+
+
+
+.role-wrapper:hover {
+    background-color: #dbe7f5;
+}
+
+
+.card-title{
+  color: #378ADD ;  ;
+
+}
+ .income{
+    color: green;
+ }
+
+ .expense{
+color: red;
+ }
+
+.chart-container {
+    width: 100%;
+    height: 250px; /* SAME height for both */
+}
