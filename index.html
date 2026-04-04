@@ -26,96 +26,365 @@
         <div id="title">
             <p>FinTrack</p>
         </div>
+        <button id="hamburger" class="hamburger-btn">
+            <i class="bi bi-list"></i>
+        </button>
 
-       <div class="items">
+        <div class="items">
 
-    <div class="menu-item active">
-        <p>
-            <i class="bi bi-grid"></i> Dashboard
-        </p>
-    </div>
+            <div class="menu-item active">
+                <p>
+                    <i class="bi bi-grid"></i> Dashboard
+                </p>
+            </div>
 
-    <div class="menu-item">
-        <p>
-            <i class="bi bi-plus-square"></i> Transactions
-        </p>
-    </div>
+            <div class="menu-item">
+                <p>
+                    <i class="bi bi-plus-square"></i> Transactions
+                </p>
+            </div>
 
-    <div class="menu-item">
-        <p>
-            <i class="bi bi-graph-up"></i> Insights
-        </p>
-    </div>
+            <div class="menu-item">
+                <p>
+                    <i class="bi bi-graph-up"></i> Insights
+                </p>
+            </div>
 
-</div>
+        </div>
     </section>
-
-
 
     <section id="main-sec">
 
-         
-        <div class="role-wrapper">
-        <i class="bi bi-person-fill"></i>
+        <section id="section-dashboard">
+            <button id="darkToggle" class="dark-toggle">
+                <i class="bi bi-moon-fill"></i>
+            </button>
+            <div class="role-wrapper">
+                <i class="bi bi-person-fill"></i>
 
-        <select id="role" class="role-dropdown">
-            <option value="admin">Admin</option>
-            <option value="viewer">Viewer</option>
-        </select>
-    </div>
-    
-    <h2>Dashboard</h2>
-     <div class="row g-3">
+                <select id="role" class="role-dropdown">
+                    <option value="admin">Admin</option>
+                    <option value="viewer">Viewer</option>
+                </select>
+            </div>
 
-  <div class="col-md-4">
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title">Total Income</h5>
-        <h6 class="card-subtitle mb-2 income">&#8377;4,50,000</h6>
-      </div>
-    </div>
-  </div>
+            <h2>Dashboard</h2>
+            <div class="row g-3">
 
-  <div class="col-md-4">
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title">Total Expenses</h5>
-        <h6 class="card-subtitle mb-2 expense">&#8377;50,000</h6>
-      </div>
-    </div>
-  </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Income</h5>
+                            <h6 class="card-subtitle mb-2 income">—</h6>
+                        </div>
+                    </div>
+                </div>
 
-  <div class="col-md-4">
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title">Total Balance</h5>
-        <h6 class="card-subtitle mb-2 balance">&#8377;4,00,000</h6>
-      </div>
-    </div>
-  </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Expenses</h5>
+                            <h6 class="card-subtitle mb-2 expense">—</h6>
+                        </div>
+                    </div>
+                </div>
 
-<div class="row g-3 mt-2">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Balance</h5>
+                            <h6 class="card-subtitle mb-2 balance">—</h6>
+                        </div>
+                    </div>
+                </div>
 
-  <div class="col-md-6">
-    <div class="card p-3">
-      <h5>Balance Trend</h5>
-      <div class="chart-container">
-        <canvas id="balanceChart"></canvas>
-      </div>
-    </div>
-  </div>
+                <div class="row g-3 mt-2">
 
-  <div class="col-md-6">
-    <div class="card p-3">
-      <h5>Spending Breakdown</h5>
-      <div class="chart-container">
-        <canvas id="spendingChart"></canvas>
-      </div>
-    </div>
-  </div>
+                    <div class="col-md-6">
+                        <div class="card p-3">
+                            <h5>Balance Trend</h5>
+                            <div class="chart-container">
+                                <canvas id="balanceChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
 
-</div>
+                    <div class="col-md-6">
+                        <div class="card p-3">
+                            <h5>Spending Breakdown</h5>
+                            <div class="chart-container">
+                                <canvas id="spendingChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
 
+                </div>
+
+
+                <div class="row g-3 mt-2">
+                    <div class="col-12">
+                        <div class="card p-3">
+                            <h5>Monthly Comparison</h5>
+                            <div class="chart-container-wide">
+                                <canvas id="monthlyChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row g-3 mt-2">
+
+
+                    <div class="col-md-4">
+                        <div class="card p-3 h-100">
+                            <h5 class="mb-3">Quick Stats</h5>
+
+                            <div class="stat-row">
+                                <span class="stat-label"><i class="bi bi-arrow-up-circle-fill text-success"></i> Highest
+                                    Income</span>
+                                <span class="stat-value income">&#8377;1,20,000</span>
+                            </div>
+                            <div class="stat-divider"></div>
+
+                            <div class="stat-row">
+                                <span class="stat-label"><i class="bi bi-arrow-down-circle-fill text-danger"></i>
+                                    Highest Expense</span>
+                                <span class="stat-value expense">&#8377;18,000</span>
+                            </div>
+                            <div class="stat-divider"></div>
+
+                            <div class="stat-row">
+                                <span class="stat-label"><i class="bi bi-tag-fill" style="color:#F59E0B"></i> Top
+                                    Category</span>
+                                <span class="stat-value" style="color:#1E3A8A">Shopping</span>
+                            </div>
+                            <div class="stat-divider"></div>
+
+                            <div class="stat-row">
+                                <span class="stat-label"><i class="bi bi-calendar-check-fill" style="color:#8B5CF6"></i>
+                                    This Month</span>
+                                <span class="stat-value" style="color:#1E3A8A">&#8377;72,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-8">
+                        <div class="card p-3 h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="mb-0">Recent Transactions</h5>
+                                <span class="view-all-link">View All →</span>
+                            </div>
+
+                            <div class="txn-list" id="recentTxnList">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+        <div id="section-transactions" style="display:none">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2>Transactions</h2>
+                <button class="btn-add-txn" id="addTxnBtn">
+                    <i class="bi bi-plus-lg"></i> Add Transaction
+                </button>
+            </div>
+
+            <div class="card p-3 mb-3">
+                <div class="row g-2 align-items-center">
+                    <div class="col-md-4">
+                        <div class="search-box">
+                            <i class="bi bi-search"></i>
+                            <input type="text" id="searchInput" placeholder="Search transactions..." />
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="filter-select" id="filterType">
+                            <option value="all">All Types</option>
+                            <option value="income">Income</option>
+                            <option value="expense">Expense</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="filter-select" id="filterCategory">
+                            <option value="all">All Categories</option>
+                            <option value="Food">Food</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Bills">Bills</option>
+                            <option value="Travel">Travel</option>
+                            <option value="Entertainment">Entertainment</option>
+                            <option value="Health">Health</option>
+                            <option value="Income">Income</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="filter-select" id="sortBy">
+                            <option value="date-desc">Newest First</option>
+                            <option value="date-asc">Oldest First</option>
+                            <option value="amount-desc">Highest Amount</option>
+                            <option value="amount-asc">Lowest Amount</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <button class="btn-reset" id="resetFilters">
+                            <i class="bi bi-arrow-counterclockwise"></i> Reset
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card p-3">
+                <div class="txn-table-wrapper">
+                    <table class="txn-table">
+                        <thead>
+                            <tr>
+                                <th>Transaction</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th class="admin-only">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="txnTableBody">
+                        </tbody>
+                    </table>
+                    <div id="noTxnMsg" class="no-data-msg" style="display:none">
+                        <i class="bi bi-inbox"></i>
+                        <p>No transactions found</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="section-insights" style="display:none">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2>Insights</h2>
+                <span class="insights-subtitle">Based on your transaction history</span>
+            </div>
+
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-3 col-sm-6">
+                    <div class="card insight-card p-3">
+                        <div class="insight-icon-wrap" style="background:#dcfce7; color:#16a34a">
+                            <i class="bi bi-trophy-fill"></i>
+                        </div>
+                        <div class="insight-label">Top Spending Category</div>
+                        <div class="insight-value" id="topCategoryVal">—</div>
+                        <div class="insight-sub" id="topCategorySub">—</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card insight-card p-3">
+                        <div class="insight-icon-wrap" style="background:#fee2e2; color:#dc2626">
+                            <i class="bi bi-arrow-down-circle-fill"></i>
+                        </div>
+                        <div class="insight-label">Largest Single Expense</div>
+                        <div class="insight-value expense" id="largestExpenseVal">—</div>
+                        <div class="insight-sub" id="largestExpenseSub">—</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card insight-card p-3">
+                        <div class="insight-icon-wrap" style="background:#dbeafe; color:#1E3A8A">
+                            <i class="bi bi-piggy-bank-fill"></i>
+                        </div>
+                        <div class="insight-label">Savings Rate</div>
+                        <div class="insight-value balance" id="savingsRateVal">—</div>
+                        <div class="insight-sub" id="savingsRateSub">—</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card insight-card p-3">
+                        <div class="insight-icon-wrap" style="background:#ede9fe; color:#8B5CF6">
+                            <i class="bi bi-calendar3"></i>
+                        </div>
+                        <div class="insight-label">Most Active Month</div>
+                        <div class="insight-value" style="color:#8B5CF6" id="activeMonthVal">—</div>
+                        <div class="insight-sub" id="activeMonthSub">—</div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <div class="card p-3">
+                        <h5>Category-wise Spend Distribution</h5>
+                        <div style="height:260px">
+                            <canvas id="insightCategoryChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-3">
+                        <h5>Monthly Income vs Expense Trend</h5>
+                        <div style="height:260px">
+                            <canvas id="insightMonthlyChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card p-3">
+                <h5 class="mb-3">Smart Observations</h5>
+                <div id="observationsList" class="observations-list">
+
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="txnModal" style="display:none">
+            <div class="modal-box">
+                <div class="modal-header">
+                    <h5 id="modalTitle">Add Transaction</h5>
+                    <i class="bi bi-x-lg modal-close" id="closeModal"></i>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" id="txnName" placeholder="e.g. Grocery Shopping" />
+                    </div>
+                    <div class="form-group">
+                        <label>Amount (₹)</label>
+                        <input type="number" id="txnAmount" placeholder="e.g. 1500" />
+                    </div>
+                    <div class="form-group">
+                        <label>Type</label>
+                        <select id="txnType">
+                            <option value="income">Income</option>
+                            <option value="expense">Expense</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select id="txnCategory">
+                            <option>Food</option>
+                            <option>Shopping</option>
+                            <option>Bills</option>
+                            <option>Travel</option>
+                            <option>Entertainment</option>
+                            <option>Health</option>
+                            <option>Income</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" id="txnDate" />
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn-cancel" id="cancelModal">Cancel</button>
+                    <button class="btn-save" id="saveModal">Save</button>
+                </div>
+            </div>
+        </div>
     </section>
 
 
@@ -123,8 +392,8 @@
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
 
-        
-        
+
+
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="script.js"></script>
 </body>
